@@ -1,0 +1,29 @@
+{
+  "holdings": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "shares": 100
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "shares": 50
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "shares": 25
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla Inc.",
+      "shares": 30
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "shares": 40
+    }
+  ]
+}
